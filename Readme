@@ -1,0 +1,20 @@
+Name : 
+
+req from user:
+  -F2 ( front load)
+  -F3 (incline load )
+  - w ( weight of tractor  )
+  - wb (Wheel base)
+  - F5 ( Right or left side load )
+  - alpha  ( incline angle)
+  - Tr (track Width    )
+Equ:
+ - xcg=(F2*wb)/w
+ - Ycg= ( F3 * cos (alpha )* (Wb-w)*cos( alpha)* Xcg)/W sin ( alpha )
+ - Z= Tr/2 - F5*Tr/W
+Graph: 
+  tan(sita  ) = Tr/ ( 2*ycg)
+
+x==> siua     y==. Ycg
+
+range ( 0 -    )----> Ycg 
