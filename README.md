@@ -113,11 +113,19 @@ The application uses **Neumorphism (Soft UI)** to deliver a premium user experie
 
 ## 📸 Screenshots
 
-<img width="376" height="567" alt="Screenshot 2026-04-14 203324" src="https://github.com/user-attachments/assets/128e2808-3886-44dd-a880-32b3f9cdd94f" /><img width="437" height="598" alt="Screenshot 2026-04-14 203613" src="https://github.com/user-attachments/assets/80a2fe0e-31bd-4cd7-beca-604759e7e86b" />
-<img width="408" height="576" alt="Screenshot 2026-04-14 203400" src="https://github.com/user-attachments/assets/f1cfd84a-2360-451c-8e40-792fd5864cc0" />
-<img width="395" height="581" alt="Screenshot 2026-04-14 203349" src="https://github.com/user-attachments/assets/ce92a712-5fa7-478a-b300-c6cf3c327b40" />
-<img width="407" height="586" alt="Screenshot 2026-04-14 203340" src="https://github.com/user-attachments/assets/e40150d5-ea24-4505-9c80-e64ea40943da" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/128e2808-3886-44dd-a880-32b3f9cdd94f" width="45%" />
+  <img src="https://github.com/user-attachments/assets/80a2fe0e-31bd-4cd7-beca-604759e7e86b" width="45%" />
+</p>
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/f1cfd84a-2360-451c-8e40-792fd5864cc0" width="45%" />
+  <img src="https://github.com/user-attachments/assets/ce92a712-5fa7-478a-b300-c6cf3c327b40" width="45%" />
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/e40150d5-ea24-4505-9c80-e64ea40943da" width="45%" />
+</p>
 ---
 
 ## 🤝 Contributing
